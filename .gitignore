@@ -1,0 +1,49 @@
+# Godot 4
+.godot/
+/android/
+
+# Temporary files
+*.tmp
+*.TMP
+*.log
+*.bak
+
+# IDE settings
+.vscode/
+.idea/
+.vs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Exported builds
+/build/
+/builds/
+/exports/
+*.exe
+*.pck
+*.apk
+*.aab
+
+# Credentials
+export_credentials.cfg
+.env
+.env.*
+*.keystore
+*.jks
+# Third-party assets excluded from public portfolio
+/assets/
+/Creature/
+
+# Imported asset metadata
+*.import
+
+# Source code portfolio
+*.tscn
+*.scn
+*.tres
+*.res
+project.godot
+icon.svg
